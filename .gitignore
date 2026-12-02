@@ -1,0 +1,8 @@
+bot-backups-staging/
+*.zip
+*.part*
+*.pem
+*.key
+.env
+.env.*
+__pycache__/

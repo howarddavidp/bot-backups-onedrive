@@ -1,0 +1,30 @@
+{
+  "name": "bot-backups-onedrive",
+  "displayName": "Bot Backups (OneDrive)",
+  "version": "1.0.0",
+  "description": "Weekly per-bot Grok Bot backups into Microsoft OneDrive: one folder per bot, secrets excluded, only changed bots uploaded, quiet when nothing is new.",
+  "author": {
+    "name": "David Howard (Dave'O)"
+  },
+  "homepage": "https://github.com/howarddavidp/bot-backups-onedrive",
+  "repository": "https://github.com/howarddavidp/bot-backups-onedrive",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "backup",
+    "onedrive",
+    "microsoft",
+    "grok-bot",
+    "per-bot",
+    "weekly",
+    "restore"
+  ],
+  "category": "productivity",
+  "tags": [
+    "backup",
+    "onedrive",
+    "microsoft",
+    "grok-bot"
+  ],
+  "skills": "./skills/"
+}
